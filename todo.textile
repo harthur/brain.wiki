@@ -1,0 +1,12 @@
+h2. Things To Do
+
+* IE support. Right now brain does not work in Internet Explorer because:
+** get()/set() JavaScript getters
+** maybe other reasons
+* Namespace pollution. Don't leak @Node@, @Layer@ in browser brain.js
+* CommonJS package. Turn into a real CommonJS package.
+* Other modules. Add other ML modules to package?
+** support vector machines
+** other supervised learning classifiers
+* Build. Turn the module/package into a browser file more easily.
+* Browser tests. Convert tests to run in browser so can easily test browser compat.
