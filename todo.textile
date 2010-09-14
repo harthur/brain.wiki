@@ -4,7 +4,6 @@ h2. Things To Do
 ** get()/set() JavaScript getters
 ** maybe other reasons
 * Namespace pollution. Don't leak @Node@, @Layer@ in browser brain.js
-* CommonJS package. Turn into a real CommonJS package.
 * Other modules. Add other ML modules to package?
 ** support vector machines
 ** other supervised learning classifiers
