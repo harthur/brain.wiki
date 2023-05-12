@@ -1,2 +1,4 @@
 <h1>Welcome</h1>
 As this project is discontinued, you might want to check out another Javascript library that allows the creation of neural networks, such as "Neataptic":https://github.com/wagenaartje/neataptic!
+
+Neutral Networks courses check "here":https://skillcombo.com/topic/neural-networks/
